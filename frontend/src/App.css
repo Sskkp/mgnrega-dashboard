@@ -1,0 +1,7 @@
+body { font-family: Arial, Helvetica, sans-serif; margin:0; padding:0; background:#f7faf7; color:#0f172a; }
+.container { max-width:960px; margin:36px auto; padding:20px; }
+.nav { display:flex; gap:12px; align-items:center; margin-bottom:20px; }
+.card { background:white; padding:18px; border-radius:12px; box-shadow:0 6px 18px rgba(2,6,23,0.06); }
+.tile { display:block; padding:12px; border-radius:10px; text-decoration:none; color:#064e3b; background:#ecfdf5; margin-bottom:10px; }
+.center { text-align:center; }
+.select { padding:10px; font-size:16px; }

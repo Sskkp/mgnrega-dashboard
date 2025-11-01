@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "code": "AN",
+    "name": "Andaman & Nicobar Islands",
+    "year": 2025,
+    "activeWorkers": 9507,
+    "personDays": 23465,
+    "assetsCreated": 4651
+  },
+  {
+    "id": 2,
+    "code": "AP",
+    "name": "Andhra Pradesh",
+    "year": 2025,
+    "activeWorkers": 9545419,
+    "personDays": 155833727,
+    "assetsCreated": 8395784
+  },
+  {
+    "id": 3,
+    "code": "AR",
+    "name": "Arunachal Pradesh",
+    "year": 2025,
+    "activeWorkers": 359907,
+    "personDays": 6280268,
+    "assetsCreated": 38998
+  },
+  {
+    "id": 4,
+    "code": "AS",
+    "name": "Assam",
+    "year": 2025,
+    "activeWorkers": 5142488,
+    "personDays": 36812265,
+    "assetsCreated": 2531956
+  },
+  {
+    "id": 5,
+    "code": "BR",
+    "name": "Bihar",
+    "year": 2025,
+    "activeWorkers": 9859440,
+    "personDays": 154297889,
+    "assetsCreated": 6379760
+  },
+  {
+    "id": 6,
+    "code": "CG",
+    "name": "Chhattisgarh",
+    "year": 2025,
+    "activeWorkers": 8500000,
+    "personDays": 132004500,
+    "assetsCreated": 5700000
+  },
+  {
+    "id": 7,
+    "code": "DL",
+    "name": "Delhi",
+    "year": 2025,
+    "activeWorkers": 30000,
+    "personDays": 120000,
+    "assetsCreated": 2000
+  },
+  {
+    "id": 8,
+    "code": "GJ",
+    "name": "Gujarat",
+    "year": 2025,
+    "activeWorkers": 3200000,
+    "personDays": 58000000,
+    "assetsCreated": 2500000
+  },
+  {
+    "id": 9,
+    "code": "HR",
+    "name": "Haryana",
+    "year": 2025,
+    "activeWorkers": 1500000,
+    "personDays": 22000000,
+    "assetsCreated": 800000
+  },
+  {
+    "id": 10,
+    "code": "HP",
+    "name": "Himachal Pradesh",
+    "year": 2025,
+    "activeWorkers": 900000,
+    "personDays": 13000000,
+    "assetsCreated": 600000
+  }
+]
